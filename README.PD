@@ -1,0 +1,16 @@
+Book Sales Analysis Dashboard
+
+Interactive dashboard designed to explore and analyze book sales, user ratings, and market trends over time.
+This project provides insights into the relationship between book popularity, pricing, and user satisfaction, helping identify best-selling and highly rated books.
+
+Key Insights
+Books with higher ratings do not always have the most reviews
+Lower-priced books tend to have higher popularity
+Certain genres dominate in both ratings and sales
+A small group of authors consistently leads in total reviews
+
+Technologies Used
+Python
+Pandas
+Plotly
+Streamlit
